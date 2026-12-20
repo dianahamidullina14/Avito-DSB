@@ -1,0 +1,3 @@
+# Дополнительно для USE_EMB=True в ноутбуке
+torch
+sentence-transformers

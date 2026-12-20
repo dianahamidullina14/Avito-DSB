@@ -1,0 +1,10 @@
+# Данные и результаты
+data/*.csv
+data/*.csv.gz
+outputs/
+.cache/
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
